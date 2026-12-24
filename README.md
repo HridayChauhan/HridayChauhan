@@ -1,6 +1,6 @@
 # Hi, I’m Hriday Chauhan
 
-**MSc Data Science at Heriot-Watt University Dubai · Former Associate Consulant in Technology Risk at Ersnt & Young Associates LLP**
+**MSc Data Science at Heriot-Watt University Dubai · Former Associate Consultant in Technology Risk at Ersnt & Young Associates LLP**
 
 I spent nearly two years at EY testing IT controls across SAP, Oracle and Microsoft Dynamics. I worked with client teams to understand how their systems operated, then checked audit trails, backup records and other evidence to see whether those controls worked in practice.
 
